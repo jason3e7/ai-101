@@ -105,6 +105,7 @@ updated: 2026-07-04
 
 | 工具 | 特色 |
 |---|---|
+| [AI 101 - Pi](03-tools/agents-platforms/pi.md) | 極簡可擴充的 AI agent harness（badlogic，MIT）：統一多家 LLM API + agent 迴圈 + TUI/SDK/RPC；不綁廠商、本地模型友善，但無內建權限需自己沙箱；附與 Claude Code 選型對照 |
 | [AI 101 - Mistral AI](03-tools/agents-platforms/mistral-ai.md) | 法國開源 AI 平台，MoE 架構、Apache 2.0、雲端 + 自架皆支援 |
 | [AI 101 - OpenClaw](03-tools/agents-platforms/openclaw.md) | 自架式 AI 閘道器，串接 LINE/Discord/Slack 等通訊平台 |
 | [AI 101 - Hermes Agent](03-tools/agents-platforms/hermes-agent.md) | 開源個人 AI 助理，持久記憶 + 自我進化 Skills |
